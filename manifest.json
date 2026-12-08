@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Reddit Flair Hider",
+  "version": "1.0.0",
+  "description": "Hide Reddit posts by flair.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Reddit Flair Hider"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.reddit.com/*", "https://old.reddit.com/*", "https://new.reddit.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

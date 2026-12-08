@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font: 14px system-ui, sans-serif; width: 280px; margin: 12px; }
+    h1 { font-size: 16px; margin: 0 0 10px; }
+    form { display: flex; gap: 6px; margin: 10px 0; }
+    input[type=text] { flex: 1; padding: 4px 6px; }
+    ul { list-style: none; padding: 0; margin: 0; max-height: 300px; overflow-y: auto; }
+    li { display: flex; justify-content: space-between; align-items: center;
+         padding: 4px 6px; border-bottom: 1px solid #ddd; }
+    li button { border: none; background: none; cursor: pointer; color: #c00; font-size: 16px; }
+    .empty { color: #888; font-style: italic; }
+  </style>
+</head>
+<body>
+  <h1>Reddit Flair Hider</h1>
+  <label><input type="checkbox" id="enabled"> Enabled</label><br>
+  <label><input type="checkbox" id="hide-ads"> Hide ads</label>
+  <form id="add-form">
+    <input type="text" id="flair-input" placeholder="Flair to hide" autofocus>
+    <button type="submit">Add</button>
+  </form>
+  <ul id="flair-list"></ul>
+  <script src="popup.js"></script>
+</body>
+</html>
